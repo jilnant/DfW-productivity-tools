@@ -1,0 +1,18 @@
+location: repositories
+sources:
+  - name: dfw
+    type: git
+    repo: https://github.com/deliveroo/dfw
+    rev: main
+  - name: at-work
+    type: git
+    repo: https://github.com/deliveroo/at-work
+    rev: main
+  - name: external-delivery-services
+    type: git
+    repo: https://github.com/deliveroo/external-delivery-services
+    rev: main
+  - name: grpc-models
+    type: git
+    repo: https://github.com/deliveroo/grpc-models
+    rev: main   
